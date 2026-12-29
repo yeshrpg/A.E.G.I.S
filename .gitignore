@@ -1,3 +1,9 @@
 datasets/
 *.pt
 *.onnx
+runs/detect/predict/
+runs/detect/runs/
+alerts/
+violations.csv
+bus.jpg
+*.tflite
