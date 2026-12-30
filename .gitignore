@@ -7,3 +7,4 @@ alerts/
 violations.csv
 bus.jpg
 *.tflite
+aegis_runs/
