@@ -11,7 +11,7 @@ def blur_faces(img):
     return img
 from ultralytics import YOLO
 
-WEIGHTS = "runs/detect/runs/detect/aegis_phase2-2/weights/best.pt"
+WEIGHTS = "runs/detect/aegis_runs/aegis_v2/weights/best.pt"
 CONF = 0.25
 COOLDOWN = 5  # seconds between alerts of the same violation type
 

@@ -2,7 +2,7 @@ import cv2
 from ultralytics import YOLO
 
 # Load your trained model
-model = YOLO("runs/detect/runs/detect/aegis_phase2-2/weights/best.pt")
+model = YOLO("runs/detect/aegis_runs/aegis_v2/weights/best.pt")
 
 # Open Webcam (use 0 for default camera)
 cap = cv2.VideoCapture(0)

@@ -18,19 +18,18 @@ flowchart LR
 hardhat, mask, no-hardhat, no-mask, no-safety vest, person, safety cone, safety vest, machinery, vehicle (10 classes, Roboflow Construction Site Safety v28).
 
 ## Results (114 validation images)
-| Metric | YOLOv8n (v1) | YOLOv8s (v2) |
+| Metric | YOLOv8n (v1) | YOLOv8s (v2, shipped) |
 |---|---|---|
-| Precision | 0.640 | <...> |
-| Recall | 0.528 | <...> |
-| mAP50 | 0.568 | <...> |
-| mAP50-95 | 0.269 | <...> |
-| mAP50 no-hardhat | 0.457 | <...> |
-| mAP50 no-mask | 0.389 | <...> |
-| mAP50 no-safety vest | 0.415 | <...> |
-| Latency, RTX 4050 | 7.5 ms | <...> |
-| Latency, laptop CPU (ONNX) | <...> | <...> |
-
-Known weakness: the `no-*` violation classes have the lowest recall. The training set is small and the violation classes are under-represented. The next step is more violation samples and hard-negative mining.
+| Precision | 0.640 | 0.924 |
+| Recall | 0.528 | 0.785 |
+| mAP50 | 0.568 | 0.845 |
+| mAP50-95 | 0.269 | 0.576 |
+| mAP50 no-hardhat | 0.457 | 0.764 |
+| mAP50 no-mask | 0.389 | 0.711 |
+| mAP50 no-safety vest | 0.415 | 0.790 |
+| Latency, RTX 4050 (inference only) | 7.5 ms | 4.4 ms |
+| Latency, laptop CPU (ONNX) | n/a | <...> |
+Next Improvements: More no-mask and vehicle samples are the next improvement.
 
 ## Quick start
 ```powershell
